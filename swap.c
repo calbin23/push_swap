@@ -3,10 +3,18 @@
 /*                                                        :::      ::::::::   */
 /*   swap.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: calbin <calbin@student.42lyon.fr>          +#+  +:+       +#+        */
+/*   By: rbennace <rbennace@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 20:11:00 by calbin            #+#    #+#             */
-/*   Updated: 2026/12/03 20:11:01 by calbin           ###   ########.fr       */
+/*   Updated: 2026/12/03 23:05:08 by rbennace         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+void	ft_swap(int *stack)
+{
+	int	temp;
+
+	temp = stack[0];
+	stack[0] = stack[1];
+	stack[1] = temp;
+}
