@@ -6,7 +6,21 @@
 /*   By: rbennace <rbennace@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 20:12:24 by rbennace          #+#    #+#             */
-/*   Updated: 2026/12/03 20:12:25 by rbennace         ###   ########.fr       */
+/*   Updated: 2026/12/03 20:25:58 by rbennace         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include <stddef.h>
+
+size_t	ft_strlen(char *s)
+{
+	size_t	i;
+
+	i = 0;
+	while (*s)
+	{
+		s++;
+		i++;
+	}
+	return (i);
+}
