@@ -6,7 +6,7 @@
 #    By: calbin <calbin@student.42lyon.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/03 17:47:10 by calbin            #+#    #+#              #
-#    Updated: 2026/12/04 16:23:41 by calbin           ###   ########.fr        #
+#    Updated: 2026/12/04 17:50:55 by calbin           ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -17,7 +17,7 @@ NAME = push_swap
 HEADER =
 CFLAGS = -Wall -Wextra -Werror
 CC = cc
-SRCS = main.c
+SRCS = main.c disorder.c
 OBJS = $(SRCS:.c=.o)
 
 .PHONY: all clean fclean re
