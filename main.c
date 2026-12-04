@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: calbin <calbin@student.42lyon.fr>          +#+  +:+       +#+        */
+/*   By: rbennace <rbennace@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 20:21:14 by rbennace          #+#    #+#             */
-/*   Updated: 2026/12/04 21:18:18 by calbin           ###   ########.fr       */
+/*   Updated: 2026/12/04 21:33:17 by rbennace         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -69,10 +69,12 @@ int	main(int argc, char **argv)
 			long val = ft_atol(argv[i]);
 			if (val > INT_MAX || val < INT_MIN || (val == 0 && argv[i][0] != '0'))
 			{
-				ft_putstr_fd("Error\n", 1);
+				ft_putstr_fd("Error\n", 2);
 				return (1);
 			}
 			int *curr = malloc(sizeof(int));
+            if (!curr)
+                return (1);
 			*curr = val;
 			ft_lstadd_back(&stack_a, ft_lstnew(curr));
 		}
