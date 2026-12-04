@@ -6,15 +6,15 @@
 /*   By: rbennace <rbennace@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 20:11:00 by calbin            #+#    #+#             */
-/*   Updated: 2026/12/03 23:05:08 by rbennace         ###   ########.fr       */
+/*   Updated: 2026/12/04 16:50:46 by rbennace         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-void	ft_swap(int *stack)
-{
-	int	temp;
+#include "pushswap.h"
+#include "libft.h"
 
-	temp = stack[0];
-	stack[0] = stack[1];
-	stack[1] = temp;
+void	swap_list(t_list *stack)
+{
+	stack-> next;
+	
 }
