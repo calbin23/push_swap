@@ -6,15 +6,28 @@
 /*   By: rbennace <rbennace@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 20:11:00 by calbin            #+#    #+#             */
-/*   Updated: 2026/12/04 16:50:46 by rbennace         ###   ########.fr       */
+/*   Updated: 2026/12/04 17:27:04 by rbennace         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "pushswap.h"
 #include "libft.h"
+#include <stdlib.h>
 
-void	swap_list(t_list *stack)
+void *f(void *empty)
 {
-	stack-> next;
-	
+	return(empty);
+}
+
+void	swap_list(t_list **stack)
+{
+	t_list	*first;
+	t_list	*second;
+
+	if (!stack || !(*stack)->next || !*stack)
+	first = *stack;
+	second = first->next;
+	first->next = second->next;
+	second->next = first;
+	*stack = second;
 }
