@@ -6,7 +6,7 @@
 /*   By: rbennace <rbennace@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 23:41:31 by rbennace          #+#    #+#             */
-/*   Updated: 2026/12/03 23:42:02 by rbennace         ###   ########.fr       */
+/*   Updated: 2026/12/04 15:36:19 by rbennace         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,3 +38,15 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	}
 	return (dest);
 }
+// #include <string.h>
+
+// int main ()
+// {
+// 	const char dest[] = "salut";
+
+// 	__builtin_printf("%s\n", dest);
+// 	__builtin_printf("%d\n", strlen(dest));
+
+// 	__builtin_printf("%s\n", ft_memmove(dest + 1, dest, strlen(dest) + 1));
+// 	__builtin_printf("%d", strlen(dest));
+// }
