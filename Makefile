@@ -6,7 +6,7 @@
 #    By: calbin <calbin@student.42lyon.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/03 17:47:10 by calbin            #+#    #+#              #
-#    Updated: 2026/12/04 18:20:55 by calbin           ###   ########.fr        #
+#    Updated: 2026/12/04 21:15:17 by calbin           ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -25,7 +25,8 @@ SRCS =	main.c \
 		simple.c \
 		medium.c \
 		complex.c \
-		doop.c
+		doop.c \
+		ft_atol.c
 OBJS = $(SRCS:.c=.o)
 
 .PHONY: all clean fclean re

@@ -6,7 +6,7 @@
 /*   By: calbin <calbin@student.42lyon.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 22:50:56 by rbennace          #+#    #+#             */
-/*   Updated: 2026/12/04 18:13:13 by calbin           ###   ########.fr       */
+/*   Updated: 2026/12/04 21:16:11 by calbin           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,5 +24,6 @@ typedef enum e_strategy
 }	t_strategy;
 
 float	compute_disorder(t_list *stack);
+long	ft_atol(const char *str);
 
 #endif
