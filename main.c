@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: calbin <calbin@student.42lyon.fr>          +#+  +:+       +#+        */
+/*   By: rbennace <rbennace@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 20:21:14 by rbennace          #+#    #+#             */
-/*   Updated: 2026/12/04 16:50:33 by calbin           ###   ########.fr       */
+/*   Updated: 2026/12/04 18:14:17 by rbennace         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,3 +41,4 @@ int	main(int argc, char **argv)
 	printf("\n\nStrategy: %d", strategy);
 	return (0);
 }
+

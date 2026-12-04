@@ -6,7 +6,7 @@
 /*   By: rbennace <rbennace@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/04 15:09:56 by rbennace          #+#    #+#             */
-/*   Updated: 2026/12/04 15:22:34 by rbennace         ###   ########.fr       */
+/*   Updated: 2026/12/04 17:40:30 by rbennace         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,13 +15,13 @@
 void	doop(int *stack_a, int *stack_b, char *op)
 {
 	if (op == "sa")
-		return (ft_swap(stack_a));
+		return (swap_list(stack_a));
 	else if (op == "sb")
-		return (ft_swap(stack_b));
+		return (swap_list(stack_b));
 	else if (op == "ss")
 	{
-		ft_swap(stack_a);
-		ft_swap(stack_b);
+		swap_list(stack_a);
+		swap_list(stack_b);
 		return ;
 	}
 	else if (op == "pa")

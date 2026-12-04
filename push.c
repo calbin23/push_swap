@@ -3,10 +3,25 @@
 /*                                                        :::      ::::::::   */
 /*   push.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: calbin <calbin@student.42lyon.fr>          +#+  +:+       +#+        */
+/*   By: rbennace <rbennace@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 20:12:24 by rbennace          #+#    #+#             */
-/*   Updated: 2026/12/04 16:51:26 by calbin           ###   ########.fr       */
+/*   Updated: 2026/12/04 18:10:44 by rbennace         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
+
+void	ft_push(t_list **f_stack, t_list **s_stack)
+{
+	t_list *temp;
+
+	if (!f_stack || !s_stack || !*s_stack)
+		return ;
+	temp = *s_stack;
+	*s_stack = temp->next;
+	temp->next = *f_stack;
+	*f_stack = temp;
+}
+
 
