@@ -1,8 +1,7 @@
 *.o
 *.out
-push_swap
-.gitignore
-main_rbennace.c
-libft.a
+*.a
 *.txt
 checker_*
+push_swap
+main_rbennace.c

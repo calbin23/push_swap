@@ -10,9 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "pushswap.h"
-#include "libft.h"
-#include <stdlib.h>
+#include "push_swap.h"
 
 void	swap_list(t_list **stack)
 {

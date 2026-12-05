@@ -14,7 +14,7 @@ LIBFT_DIR = libft
 LIBFT = $(LIBFT_DIR)/libft.a
 
 NAME = push_swap
-HEADER =
+HEADER = push_swap.h
 CFLAGS = -Wall -Wextra -Werror
 CC = cc
 SRCS =	main.c \

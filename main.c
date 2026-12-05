@@ -10,8 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
-#include "pushswap.h"
+#include "push_swap.h"
 #include <stdio.h>
 #include <stdlib.h>
 #include <unistd.h>
