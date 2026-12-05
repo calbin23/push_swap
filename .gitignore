@@ -3,3 +3,6 @@
 push_swap
 .gitignore
 main_rbennace.c
+libft.a
+*.txt
+checker_*
